@@ -25,4 +25,4 @@ Ejemplo: Mes 1 = 12.000€, Mes 12 = 21.000€ (Navidad)
 Las ventas suben poco a poco y en diciembre siempre suben mucho por Navidad. Hay que pedir más stock antes de diciembre.
 
 ---
-Autor: Iván - Científico de Datos
+Autor: Iván Martín - Científico de Datos
